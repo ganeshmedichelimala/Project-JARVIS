@@ -2,6 +2,7 @@
 from src.voice.speech import JarvisVoice
 from src.voice.listen import JarvisListener
 from src.core.command_processor import CommandProcessor
+from src.voice.speech import JarvisVoice
 
 
 # Display welcome message
